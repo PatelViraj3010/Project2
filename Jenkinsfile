@@ -36,7 +36,7 @@ pipeline {
 
         stage("Update Image to Minikube") {
             steps {
-                sh "kubectl set image deployment/proj2 project2=patelviraj18x/project2:${BUILD_NUMBER}"
+                sh "kubectl set image deployment/proj2 httpd=patelviraj18x/project2:${BUILD_NUMBER}"
             }
         }
     }
